@@ -4,10 +4,10 @@ All seven server clients make the same request as the [REST quickstart](../docs/
 
 ## Before you start
 
-Clone the [SDK repository](https://github.com/Fundacja-im-Bialego-Jacka/petlium-sdk), then follow the installation link for your language. Replace `/path/to/petlium-sdk` with the absolute path to the checkout.
+Clone the [SDK repository](https://github.com/bialyjack/petlium-sdk), then follow the installation link for your language. Replace `/path/to/petlium-sdk` with the absolute path to the checkout.
 
 ```sh
-git clone https://github.com/Fundacja-im-Bialego-Jacka/petlium-sdk.git
+git clone https://github.com/bialyjack/petlium-sdk.git
 export PETLIUM_API_URL=https://api.petlium.dev
 ```
 
@@ -15,7 +15,7 @@ The SDKs default to `https://api.petlium.dev` and work without a key. Optionally
 
 ## TypeScript
 
-[Install the TypeScript SDK](https://github.com/Fundacja-im-Bialego-Jacka/petlium-sdk/tree/main/typescript) · Node.js 20+ (ESM)
+[Install the TypeScript SDK](https://github.com/bialyjack/petlium-sdk/tree/main/typescript) · Node.js 20+ (ESM)
 
 ```ts
 import { Petlium } from "petlium";
@@ -34,7 +34,7 @@ for (const { id, name } of page.data) {
 
 ## Go
 
-[Install the Go SDK](https://github.com/Fundacja-im-Bialego-Jacka/petlium-sdk/tree/main/go) · Go 1.17+
+[Install the Go SDK](https://github.com/bialyjack/petlium-sdk/tree/main/go) · Go 1.17+
 
 ```go
 package main
@@ -44,7 +44,7 @@ import (
     "fmt"
     "log"
 
-    "github.com/Fundacja-im-Bialego-Jacka/petlium-sdk/go"
+    "github.com/bialyjack/petlium-sdk/go"
 )
 
 func main() {
@@ -62,7 +62,7 @@ func main() {
 
 ## Rust
 
-[Install the Rust SDK](https://github.com/Fundacja-im-Bialego-Jacka/petlium-sdk/tree/main/rust) · Stable Rust (2024 edition)
+[Install the Rust SDK](https://github.com/bialyjack/petlium-sdk/tree/main/rust) · Stable Rust (2024 edition)
 
 ```rust
 fn main() -> Result<(), petlium::Error> {
@@ -77,7 +77,7 @@ fn main() -> Result<(), petlium::Error> {
 
 ## Python
 
-[Install the Python SDK](https://github.com/Fundacja-im-Bialego-Jacka/petlium-sdk/tree/main/python) · Python 3.11+
+[Install the Python SDK](https://github.com/bialyjack/petlium-sdk/tree/main/python) · Python 3.11+
 
 Run this example in your application directory with a separate virtual environment. From the cookbook root, the local `petlium.py` helper can shadow the installed SDK.
 
@@ -92,7 +92,7 @@ for species in page["data"]:
 
 ## PHP
 
-[Install the PHP SDK](https://github.com/Fundacja-im-Bialego-Jacka/petlium-sdk/tree/main/php) · PHP 8.1+ with cURL
+[Install the PHP SDK](https://github.com/bialyjack/petlium-sdk/tree/main/php) · PHP 8.1+ with cURL
 
 ```php
 <?php
@@ -107,7 +107,7 @@ foreach ($page['data'] as $species) {
 
 ## Ruby
 
-[Install the Ruby SDK](https://github.com/Fundacja-im-Bialego-Jacka/petlium-sdk/tree/main/ruby) · Ruby 3.1+
+[Install the Ruby SDK](https://github.com/bialyjack/petlium-sdk/tree/main/ruby) · Ruby 3.1+
 
 ```ruby
 require "petlium"
@@ -119,7 +119,7 @@ page["data"].each { |species| p species.values_at("id", "name") }
 
 ## Java
 
-[Install the Java SDK](https://github.com/Fundacja-im-Bialego-Jacka/petlium-sdk/tree/main/java) · JDK 17+ with Maven
+[Install the Java SDK](https://github.com/bialyjack/petlium-sdk/tree/main/java) · JDK 17+ with Maven
 
 ```java
 import dev.petlium.Client;

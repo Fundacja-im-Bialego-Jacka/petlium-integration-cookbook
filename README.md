@@ -9,7 +9,7 @@ Try a [species search](https://api.petlium.dev/v1/species?q=dog&lang=pl&limit=5)
 | [Connect with OAuth](docs/mcp-oauth.md) | [Claude](docs/mcp-oauth.md#claude) · [ChatGPT](docs/mcp-oauth.md#chatgpt) · [Cursor](docs/mcp-oauth.md#cursor) · [Claude Code](docs/mcp-oauth.md#claude-code) · [OpenClaw](docs/mcp-oauth.md#openclaw) · [Hermes](docs/mcp-oauth.md#hermes) · [Codex](docs/mcp-oauth.md#codex) |
 | Local stdio with a partner key | [Claude Desktop](docs/agents.md#claude-desktop) · [Cursor](docs/agents.md#cursor) · [Claude Code](docs/agents.md#claude-code) · [OpenClaw](docs/agents.md#openclaw) · [Hermes](docs/agents.md#hermes-agent) · [Codex](docs/agents.md#codex) |
 | Configure tools and skills | [How to edit mcp.json](docs/agents.md#how-to-add-petlium-to-mcpjson) · [Install the agent skill](docs/agents.md#install-the-skill) |
-| Use an official server SDK | [TypeScript, Go, Rust, Python, PHP, Ruby and Java](recipes/sdks.md) · [SDK repository](https://github.com/Fundacja-im-Bialego-Jacka/petlium-sdk) |
+| Use an official server SDK | [TypeScript, Go, Rust, Python, PHP, Ruby and Java](recipes/sdks.md) · [SDK repository](https://github.com/bialyjack/petlium-sdk) |
 | Try an authenticated request | [First request](docs/authentication.md) |
 | Build a bilingual intake form | [Species and breeds](recipes/species-and-breeds.md) · [Python example](examples/picker.py) |
 | Explore measurements, sizes, lifespan, life stages and visible traits | [Animal profiles](recipes/animal-profiles.md) · [Python example](examples/animal_profiles.py) |

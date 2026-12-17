@@ -18,7 +18,7 @@ The [Petlium MCP server](../server.py) runs locally over stdio. The client start
 Install [uv](https://docs.astral.sh/uv/) on the machine that runs the client. Clone the cookbook if needed, then install the locked dependencies from the checkout.
 
 ```sh
-git clone https://github.com/Fundacja-im-Bialego-Jacka/petlium-integration-cookbook.git
+git clone https://github.com/bialyjack/petlium-integration-cookbook.git
 cd petlium-integration-cookbook
 uv sync --locked
 command -v uv
