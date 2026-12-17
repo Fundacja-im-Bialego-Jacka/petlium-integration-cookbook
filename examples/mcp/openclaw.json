@@ -1,0 +1,14 @@
+{
+  "mcp": {
+    "servers": {
+      "petlium": {
+        "command": "/absolute/path/to/uv",
+        "args": [
+          "--directory", "/absolute/path/petlium-integration-cookbook",
+          "run", "--locked", "python", "server.py",
+          "--env-file", "/absolute/path/petlium.env"
+        ]
+      }
+    }
+  }
+}

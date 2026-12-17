@@ -1,0 +1,4 @@
+interface:
+  display_name: "Petlium"
+  short_description: "Look up Petlium profiles, breeds, colors, taxa and blood groups"
+  default_prompt: "Use $petlium to add a species and breed picker to my app."
